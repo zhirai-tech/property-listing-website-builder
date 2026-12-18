@@ -330,7 +330,7 @@ NODE_ENV=production node --disable-warning=ExperimentalWarning src/server.ts
 两份实现必须保持路径数据一致，由 `tests/domain/icons.test.ts` 断言；
 该测试同时会扫描界面源码，一旦再次出现表情符号即失败。
 
-演示照片为 **CC0 1.0 公共领域**作品，来自 Wikimedia Commons 的 Unsplash 导入集合，署名清单见 [`demo/photos/ATTRIBUTION.json`](demo/photos/ATTRIBUTION.json)。**这 15 张图仅用于本地演示与界面评估**，真实发布房源时应替换为权利人自己拍摄或已获授权的照片。
+演示照片为 **CC0 1.0 公共领域**作品，来自 Wikimedia Commons 的 Unsplash 导入集合（当前仓库快照未包含 `demo/photos/` 素材目录）。**这些图仅用于本地演示与界面评估**，真实发布房源时应替换为权利人自己拍摄或已获授权的照片。
 
 第 0 阶段核查的候选开源项目（PropertyWebBuilder、MicroRealEstate、OpenProperty、单房源模板类仓库）的许可证状态与取舍理由，见 [`docs/phase0-decision-record.md`](docs/phase0-decision-record.md) 与 [`docs/licenses.md`](docs/licenses.md)。**该归档是 2026-10-12 的快照，商用前必须重新核验。**
 
