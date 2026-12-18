@@ -1,4 +1,4 @@
-﻿# 后台管理界面（`/admin/`）房源管理能力 · 真实差异审计
+# 后台管理界面（`/admin/`）房源管理能力 · 真实差异审计
 
 - **审计对象**：`E:\轻量化房源管理`（Node 24 + TypeScript + Fastify + SQLite）
 - **审计范围**：`src/http/routes/admin-*.ts` 的全部后台端点 ↔ `public/admin/**` 的全部前端代码
