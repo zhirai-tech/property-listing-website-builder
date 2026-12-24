@@ -1,69 +1,96 @@
-[English](README.md) | [简体中文](README.zh-CN.md) | [Personal Website](https://zhirai.cloud)
-
 # Property Listing Website Builder
 
-A lightweight property listing manager and one-click listing-site generator.
+Self-hosted property listing manager that generates a shareable listing site in one click.
 
-## Screenshots
-![Admin properties](docs/evidence/02-admin-properties.png)
-![Public listing desktop](docs/evidence/04-public-page-desktop.png)
-![Public listing mobile](docs/evidence/12-public-page-mobile.png)
+<p>
+  <a href="https://zhirai.cloud/#work/property-listing-website-builder"><img src="https://img.shields.io/badge/project-zhirai.cloud-0b7285" alt="project"></a>
+  <img src="https://img.shields.io/badge/license-MIT-868e96" alt="license">
+  <img src="https://img.shields.io/badge/access-free-1971c2" alt="access">
+</p>
+
+> Project page: https://zhirai.cloud/#work/property-listing-website-builder · [Releases](https://github.com/zhirai-tech/property-listing-website-builder/releases) · [中文文档](README.zh-CN.md)
+
+Enter a property in the admin: photos, video, price, area, surroundings, then generate a listing page you can send out.
+
+Static HTML export, maps, i18n and reminder flows. The database is Node's built-in node:sqlite, so no separate database service.
+
+![Property Listing Website Builder](docs/evidence/04-public-page-desktop.png)
 
 ## Features
-- Property entry with photos and videos
-- Responsive public listing pages
+
+- Listings with photos and video
+- Responsive public listing page
 - Static HTML export
-- Map and multilingual support
-- Reminder workflows
-
-## Quick Start
-
-```bash
-pnpm install
-cp .env.example .env
-pnpm seed          # optional: 3 demo listings
-pnpm start
-```
-
-- Admin: `http://127.0.0.1:3210/admin/`
-- Health check: `http://127.0.0.1:3210/healthz`
-- The demo password comes from `ADMIN_PASSWORD` in `.env` (sample value `admin12345`); change it for production.
+- Maps and i18n
+- Reminder flows
 
 ## Requirements
-- Node.js >= 24 (runs TypeScript with native type stripping; no build step)
-- pnpm >= 9
-- SQLite comes from Node's built-in `node:sqlite`; no separate database server is needed
 
-## Known limitations
-- SMTP delivery has not been tested against a real mail server; the default `console` adapter writes mail content to server logs.
-- Surrounding-place data was not verified with real data; the public Overpass endpoint returned HTTP 406 in the test environment.
-- Custom-domain verification was covered with an injectable DNS adapter, not against real public DNS.
-- Demo photos are CC0 placeholders, not real property listings. Replace them with your own photos before publishing.
-- Backups are local and unencrypted.
-- Only four of the twelve optional interface languages have catalogue entries; the admin interface is Chinese-first.
+| Item | Requirement |
+| --- | --- |
+| Platforms | Web / Node.js 24+ |
+| Stack | Node.js / SQLite / TypeScript |
+| Node.js | >= 24 (native type stripping runs TS with no build step) |
+| pnpm | >= 9 |
+| Database | Node's built-in node:sqlite, no server needed |
 
-See `README.zh-CN.md` §8 for the full list of known limitations and §9 for exFAT/pnpm environment notes.
+## Install
 
-## Verification
-- `pnpm smoke` — end-to-end checks (login → create → upload → publish → public access → reminders → export → backup/restore → unpublish → delete).
-- `pnpm test` — unit and integration tests.
-- `pnpm typecheck` — TypeScript checks.
-- `pnpm verify` — local verification flow.
+1. **Install and initialise**
 
-These commands are documented in the repository; no test results are claimed here for the current snapshot.
+   ```bash
+   pnpm install
+   cp .env.example .env
+   pnpm seed          # optional: 3 demo listings
+   pnpm start
+   ```
+
+2. **Open the admin** — http://127.0.0.1:3210/admin/ , health check at /healthz.
+
+3. **Change the default password** — The demo password comes from ADMIN_PASSWORD in .env (example value admin12345) and must be changed before going live.
+
+## Usage
+
+- Runs on: Web / Node.js 24+
+- The demo password comes from ADMIN_PASSWORD in .env (example value admin12345) and must be changed before going live.
+
+## FAQ
+
+**Q: Does email really send?**
+
+SMTP has not been verified against a real mail server; the default console adapter only writes the message to the server log.
+
+**Q: Can I ship the demo photos?**
+
+No, those are CC0 placeholders; replace them with your own shots before publishing.
+
+**Q: Known limitations?**
+
+Nearby places are unverified (public Overpass returned 406 in the test environment), custom domain verification was only tested with an injectable DNS adapter, backups are local and unencrypted, and only 4 of the 12 optional UI languages have strings.
+
+## Changelog
+
+| Version | Date |
+| --- | --- |
+| — | 2026-12-22 |
+| — | 2026-12-10 |
+
+Full history and assets: [Releases](https://github.com/zhirai-tech/property-listing-website-builder/releases).
+
+## Known issues
+
+- SMTP has not been verified against a real mail server.
+- Sample photos are CC0 placeholders; replace them before publishing.
+- Only 4 of the 12 optional UI languages have strings.
 
 ## License
-MIT License; retain LICENSE and NOTICE. Third-party components remain under their own licenses.
 
----
+MIT — see [LICENSE](LICENSE).
 
 ## Author & Contact
 
-**ZHIRAI · 智睿科技 · 独立开发者**
+ZHIRAI Studio · <https://zhirai.cloud> · [All works](https://zhirai.cloud/#works)
 
-- Personal website: [zhirai.cloud](https://zhirai.cloud)
-- GitHub: [github.com/zhirai-tech](https://github.com/zhirai-tech)
-- Technical support: [xtang3125@gmail.com](mailto:xtang3125@gmail.com)
-- Business / cooperation: [zhirai@zhirai.cloud](mailto:zhirai@zhirai.cloud)
-- Slogan: *Build Ideas Into Reality / 把想法变成现实*
-- Copyright: © 2026 ZHIRAI. All Rights Reserved.
+## More documentation
+
+- [docs/HOW_TO_VERIFY.md](docs/HOW_TO_VERIFY.md)
