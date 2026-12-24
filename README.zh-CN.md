@@ -14,7 +14,7 @@
 
 支持静态 HTML 导出、地图、多语言和提醒流程。数据库用 Node 自带的 node:sqlite，不用另外装数据库服务。
 
-![房源网站生成器](docs/evidence/04-public-page-desktop.png)
+![房源网站生成器](docs/evidence/25-admin-desktop.png)
 
 ## 功能特性
 
@@ -93,4 +93,5 @@ MIT — see [LICENSE](LICENSE).
 
 ## 更多文档
 
+- [STANDARD.md](STANDARD.md)
 - [docs/HOW_TO_VERIFY.md](docs/HOW_TO_VERIFY.md)
