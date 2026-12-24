@@ -1,0 +1,166 @@
+{
+  "schema": "zhirai.work/1",
+  "slug": "property-listing-website-builder",
+  "order": 9,
+  "name": {
+    "zh": "房源网站生成器",
+    "en": "Property Listing Website Builder"
+  },
+  "category": {
+    "zh": "页面",
+    "en": "Web"
+  },
+  "version": "",
+  "status": "active",
+  "license": "MIT",
+  "tagline": {
+    "zh": "自托管房源管理，录完房源一键生成可以分享的房源页。",
+    "en": "Self-hosted property listing manager that generates a shareable listing site in one click."
+  },
+  "intro": {
+    "zh": [
+      "后台录房源：照片、视频、价格、面积、周边，录完直接生成一个能发出去的房源页。",
+      "支持静态 HTML 导出、地图、多语言和提醒流程。数据库用 Node 自带的 node:sqlite，不用另外装数据库服务。"
+    ],
+    "en": [
+      "Enter a property in the admin: photos, video, price, area, surroundings, then generate a listing page you can send out.",
+      "Static HTML export, maps, i18n and reminder flows. The database is Node's built-in node:sqlite, so no separate database service."
+    ]
+  },
+  "features": {
+    "zh": [
+      "房源录入：照片与视频",
+      "响应式公开房源页",
+      "静态 HTML 导出",
+      "地图与多语言",
+      "提醒流程"
+    ],
+    "en": [
+      "Listings with photos and video",
+      "Responsive public listing page",
+      "Static HTML export",
+      "Maps and i18n",
+      "Reminder flows"
+    ]
+  },
+  "requirements": {
+    "zh": [
+      [
+        "Node.js",
+        ">= 24（原生类型擦除跑 TS，不需要构建步骤）"
+      ],
+      [
+        "pnpm",
+        ">= 9"
+      ],
+      [
+        "数据库",
+        "Node 内置 node:sqlite，不需要数据库服务"
+      ]
+    ],
+    "en": [
+      [
+        "Node.js",
+        ">= 24 (native type stripping runs TS with no build step)"
+      ],
+      [
+        "pnpm",
+        ">= 9"
+      ],
+      [
+        "Database",
+        "Node's built-in node:sqlite, no server needed"
+      ]
+    ]
+  },
+  "install": {
+    "zh": [
+      {
+        "t": "装依赖并初始化",
+        "cmd": "pnpm install\ncp .env.example .env\npnpm seed          # 可选：3 条演示房源\npnpm start"
+      },
+      {
+        "t": "打开后台",
+        "d": "http://127.0.0.1:3210/admin/ ，健康检查在 /healthz。"
+      },
+      {
+        "t": "改掉默认密码",
+        "d": "演示密码来自 .env 里的 ADMIN_PASSWORD（示例值是 admin12345），上线前必须改。"
+      }
+    ],
+    "en": [
+      {
+        "t": "Install and initialise",
+        "cmd": "pnpm install\ncp .env.example .env\npnpm seed          # optional: 3 demo listings\npnpm start"
+      },
+      {
+        "t": "Open the admin",
+        "d": "http://127.0.0.1:3210/admin/ , health check at /healthz."
+      },
+      {
+        "t": "Change the default password",
+        "d": "The demo password comes from ADMIN_PASSWORD in .env (example value admin12345) and must be changed before going live."
+      }
+    ]
+  },
+  "faq": {
+    "zh": [
+      {
+        "q": "邮件真能发出去吗？",
+        "a": "SMTP 还没对真实邮件服务器验证过，默认的 console 适配器只是把邮件内容写到服务端日志里。"
+      },
+      {
+        "q": "示例房源照片能直接用吗？",
+        "a": "不能，那是 CC0 占位图，发布前换成自己的实拍。"
+      },
+      {
+        "q": "有哪些已知限制？",
+        "a": "周边地点数据没用真实数据验证过（公共 Overpass 接口在测试环境返回 406）；自定义域名验证只用可注入的 DNS 适配器测过，没对真实公网 DNS 跑；备份是本地且未加密；12 种可选界面语言里只有 4 种有词条。"
+      }
+    ],
+    "en": [
+      {
+        "q": "Does email really send?",
+        "a": "SMTP has not been verified against a real mail server; the default console adapter only writes the message to the server log."
+      },
+      {
+        "q": "Can I ship the demo photos?",
+        "a": "No, those are CC0 placeholders; replace them with your own shots before publishing."
+      },
+      {
+        "q": "Known limitations?",
+        "a": "Nearby places are unverified (public Overpass returned 406 in the test environment), custom domain verification was only tested with an injectable DNS adapter, backups are local and unencrypted, and only 4 of the 12 optional UI languages have strings."
+      }
+    ]
+  },
+  "updates": [
+    {
+      "date": "2026-12-22",
+      "version": "",
+      "title": "房源页支持静态 HTML 导出",
+      "items": [
+        "导出的页面不依赖后端，直接发给客户",
+        "地图和多语言一起打包进去"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "version": "",
+      "title": "视频上传与压缩",
+      "items": [
+        "手机拍的竖屏视频自动转码",
+        "单条房源最多 3 段视频"
+      ]
+    }
+  ],
+  "media": {
+    "cover": "docs/evidence/02-admin-properties.png",
+    "screenshots": []
+  },
+  "links": {
+    "repo": "https://github.com/zhirai-tech/property-listing-website-builder",
+    "site": "https://zhirai.cloud/#work/property-listing-website-builder",
+    "releases": "https://github.com/zhirai-tech/property-listing-website-builder/releases"
+  },
+  "updatedAt": "2026-12-22"
+}
