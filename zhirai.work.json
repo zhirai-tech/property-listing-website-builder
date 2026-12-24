@@ -169,8 +169,11 @@
     "TypeScript"
   ],
   "media": {
-    "cover": "docs/evidence/04-public-page-desktop.png",
-    "screenshots": []
+    "cover": "docs/evidence/15-public-page-map-working.png",
+    "screenshots": [
+      "docs/evidence/15-public-page-map-working.png",
+      "docs/evidence/02-admin-properties.png"
+    ]
   },
   "links": {
     "repo": "https://github.com/zhirai-tech/property-listing-website-builder",
