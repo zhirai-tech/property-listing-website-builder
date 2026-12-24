@@ -14,7 +14,7 @@ Enter a property in the admin: photos, video, price, area, surroundings, then ge
 
 Static HTML export, maps, i18n and reminder flows. The database is Node's built-in node:sqlite, so no separate database service.
 
-![Property Listing Website Builder](docs/evidence/04-public-page-desktop.png)
+![Property Listing Website Builder](docs/evidence/25-admin-desktop.png)
 
 ## Features
 
@@ -93,4 +93,5 @@ ZHIRAI Studio · <https://zhirai.cloud> · [All works](https://zhirai.cloud/#wor
 
 ## More documentation
 
+- [STANDARD.md](STANDARD.md)
 - [docs/HOW_TO_VERIFY.md](docs/HOW_TO_VERIFY.md)
