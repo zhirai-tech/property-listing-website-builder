@@ -12,6 +12,7 @@
   },
   "version": "",
   "status": "active",
+  "access": "free",
   "license": "MIT",
   "tagline": {
     "zh": "自托管房源管理，录完房源一键生成可以分享的房源页。",
@@ -133,6 +134,11 @@
       }
     ]
   },
+  "knownIssues": [
+    "SMTP 未对真实邮件服务器验证",
+    "示例照片是 CC0 占位图，发布前要换",
+    "12 种界面语言里只有 4 种有词条"
+  ],
   "updates": [
     {
       "date": "2026-12-22",
@@ -153,6 +159,15 @@
       ]
     }
   ],
+  "platforms": [
+    "Web",
+    "Node.js 24+"
+  ],
+  "stack": [
+    "Node.js",
+    "SQLite",
+    "TypeScript"
+  ],
   "media": {
     "cover": "docs/evidence/02-admin-properties.png",
     "screenshots": []
@@ -160,7 +175,8 @@
   "links": {
     "repo": "https://github.com/zhirai-tech/property-listing-website-builder",
     "site": "https://zhirai.cloud/#work/property-listing-website-builder",
-    "releases": "https://github.com/zhirai-tech/property-listing-website-builder/releases"
+    "releases": "https://github.com/zhirai-tech/property-listing-website-builder/releases",
+    "download": ""
   },
   "updatedAt": "2026-12-22"
 }
